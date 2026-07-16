@@ -2,7 +2,7 @@
 
 [![Docs](https://img.shields.io/badge/docs-mkdocs-blue)](https://github.com/Fast-Python/fast-collections/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![test](https://github.com/Fast-Python/fast-collections/actions/workflows/ci.yaml/badge.svg)](https://github.com/Fast-Python/fast-collections//actions/workflows/ci.yaml)
+[![test](https://github.com/Fast-Python/fast-collections/actions/workflows/ci.yaml/badge.svg)](https://github.com/Fast-Python/fast-collections//actions/workflows/test.yaml)
 [![GitHub stars](https://img.shields.io/github/stars/Fast-Python/fast-collections?style=social)](https://github.com/Fast-Python/fast-collections/)
 
 **Blazing-fast data structures and algorithms you've been missing** — written in Rust, usable from Python.
