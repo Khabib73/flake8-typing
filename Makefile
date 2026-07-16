@@ -6,7 +6,7 @@ fmt:
 	cargo fmt
 
 lint:
-	cargo clippy
+	cargo clippy -- -D warnings
 
 build:
 	maturin build --release
