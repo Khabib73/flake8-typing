@@ -58,11 +58,10 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-python-${{ matrix.python-version }}-cargo-
           
-      - name: Create virtualenv
-        run: python -m venv .venv && source .venv/bin/activate && pip install maturin
-            
-      - name: Build and install
-        run: maturin develop --release
-
-      - name: Smoke test
-        run: python tests/smoke_test.py
+      - name: Build and test
+        run: |
+          python -m venv .venv
+          source .venv/bin/activate
+          pip install maturin pytest
+          maturin develop --release
+          pytest .
