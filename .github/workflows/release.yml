@@ -11,7 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      id-token: write
 
     steps:
       - uses: actions/checkout@v4
@@ -20,6 +19,8 @@ jobs:
         with:
           command: publish
           args: --skip-existing --non-interactive
+        env:
+          MATURIN_PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
 
       - uses: softprops/action-gh-release@v2
         with:
