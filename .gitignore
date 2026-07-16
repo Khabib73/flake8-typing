@@ -6,3 +6,4 @@ venv
 fast_collections/*.so
 fast_collections/*.pyd
 fast_collections/*.dylib
+.pytest_cache
