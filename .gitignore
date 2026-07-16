@@ -1,0 +1,8 @@
+/target
+.venv
+.mypy_cache
+__pycache__/
+venv
+fast_collections/*.so
+fast_collections/*.pyd
+fast_collections/*.dylib
