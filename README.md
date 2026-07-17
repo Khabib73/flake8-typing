@@ -12,14 +12,18 @@
 
 ## Why this exists
 
-Python's standard library is missing many fundamental data structures and algorithms. Every time you need a trie, an LRU cache, a B-tree, a suffix array, or anything beyond what's in the standard library, you either copy a slow pure-Python implementation from GitHub or write your own and debug edge cases for hours.
+Python's standard library lacks many fundamental data structures and algorithms (which is not necessarily bad). Whenever you need a `trie`, a `B‑tree`, a `suffix array`, or anything beyond what's provided, you either copy a slow pure‑Python implementation from GitHub or write your own dangerous version.
 
 **fast-collections** fills those gaps with Rust implementations. You get production-ready data structures and algorithms that are orders of magnitude faster than anything you could write in pure Python — with compact memory layout and full type annotations.
 
 
 ## Why not write it yourself in Python?
 
-Pure Python is slow for data structure internals. Every node allocation creates a Python object, every lookup goes through the dict machinery. A Rust implementation avoids all of that — no object overhead, just raw performance.
+Writing such data structures from scratch is **hard**.
+Even if you know the theory, it's easy to miss edge cases or introduce subtle bugs. And pure‑Python implementations are often slow anyway.
+
+We've already done the work for you — **fast‑collections** provides well‑tested, Rust‑optimized versions of these structures.
+Just import and use them with confidence.
 
 
 ## Who is this for?
