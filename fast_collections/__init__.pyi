@@ -38,6 +38,12 @@ class Trie:
             TypeError: If word is None.
 
         Complexity: O(k) where k = len(word)
+
+        Examples:
+            >>> t = Trie()
+            >>> t.insert("hello")
+            >>> "hello" in t
+            True
         """
         ...
 
@@ -55,6 +61,14 @@ class Trie:
             TypeError: If word is None.
 
         Complexity: O(k) where k = len(word)
+
+        Examples:
+            >>> t = Trie()
+            >>> t.insert("apple")
+            >>> t.search("apple")
+            True
+            >>> t.search("app")
+            False
         """
         ...
 
@@ -74,6 +88,12 @@ class Trie:
             TypeError: If prefix is None.
 
         Complexity: O(k) where k = len(prefix)
+
+        Examples:
+            >>> t = Trie()
+            >>> t.insert("apple")
+            >>> t.starts_with("app")
+            True
         """
         ...
 
@@ -96,6 +116,12 @@ class Trie:
             TypeError: If word is None.
 
         Complexity: O(k) where k = len(word)
+
+        Examples:
+            >>> t = Trie()
+            >>> t.insert("apple")
+            >>> t.delete("apple")
+            True
         """
         ...
 
@@ -107,6 +133,12 @@ class Trie:
             The count of distinct inserted words.
 
         Complexity: O(n) where n is the total number of nodes in the trie.
+
+        Examples:
+            >>> t = Trie()
+            >>> t.insert("apple")
+            >>> t.word_count()
+            1
         """
         ...
 
@@ -123,6 +155,13 @@ class Trie:
 
         Complexity: O(m) where m is the total number of characters
         across all stored words.
+
+        Examples:
+            >>> t = Trie()
+            >>> t.insert("apple")
+            >>> t.insert("banana")
+            >>> t.collect_words()
+            ['apple', 'banana']
         """
         ...
 
