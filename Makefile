@@ -1,4 +1,4 @@
-.PHONY: all build develop test fmt lint clean clean-cargo check
+.PHONY: all build develop test fmt lint clean clean-cargo check docs
 UV ?= uv
 
 all: develop
@@ -29,11 +29,13 @@ develop:
 unit:
 	$(UV) run pytest 
 
+docs:
+	$(UV) run mkdocs serve
+
 clean-cargo:
 	cargo clean
 
 clean: clean-cargo
 	rm -rf target/wheels
-
 
 test: build unit check
