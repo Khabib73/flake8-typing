@@ -27,6 +27,6 @@ jobs:
         uses: astral-sh/setup-uv@v3
 
       - run: uv sync --group docs
-      - run: mkdocs gh-deploy --force
+      - run: uv run mkdocs gh-deploy --force
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
