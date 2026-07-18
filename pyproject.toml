@@ -23,6 +23,13 @@ classifiers = [
     "Programming Language :: Rust",
     "Operating System :: OS Independent",
 ]
+[dependency-groups]
+dev = [
+    "maturin>=1.14.1",
+    "pytest>=8.3.5",
+    "ruff>=0.15.22",
+]
+
 
 [build-system]
 requires = ["maturin>=1.0"]
