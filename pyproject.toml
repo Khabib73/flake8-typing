@@ -1,3 +1,7 @@
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
 [project]
 name = "flake8-typing"
 version = "0.0.0"
@@ -7,16 +11,53 @@ authors = [
 ]
 readme = "README.md"
 requires-python = ">=3.11, <4.0"
-keywords = ["flake8", "typing", "lint", "plugin"]
+keywords = ["flake8", "typing", "lint", "plugin", "qa",]
 classifiers = [
     "Framework :: Flake8",
+    "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Software Development :: Quality Assurance",
 ]
 
-[build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
-build-backend = "poetry.core.masonry.api"
+dependencies = [
+    "flake8 >= 6.0.0, < 8.0.0",
+]
 
-[tool.poetry.urls]
+[project.urls]
 Repository = "https://github.com/Khabib73/flake8-typing"
+
+[project.entry-points."flake8.extension"]
+TL = "flake8_typing.checker:Checker"
+
+[dependency-groups]
+dev = [
+    "black==26.10.1",
+    "isort==9.0.2",
+    "mypy==2.4.0",
+    "wemake-python-styleguide==1.9.0",
+    "pytest==9.0.3",
+]
+
+[tool.isort]
+profile = "black"
+combine_as_imports = true
+skip_gitignore = true
+
+[tool.black]
+line-length = 80
+target-version = ['py311']
+skip-magic-trailing-comma = true
+
+[tool.mypy]
+files = ["flake8_typing"]
+show_traceback = true
+pretty = true
+strict = true
+enable_error_code = "ignore-without-code,redundant-expr,possibly-undefined"
+warn_unreachable = true
+allow_subclassing_any = true
