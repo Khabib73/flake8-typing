@@ -14,8 +14,9 @@ pip install flake8-typing
 
 ## Running
 
+```bash
 flake8 your_module.py --select=TL
-
+```
 
 ## What we are about
 
@@ -25,6 +26,6 @@ to make all people write **exactly** the same `Python typing` code.
 |                                        | flake8-pyi | mypy | ruff | flake8-typing |
 |:---------------------------------------|:----------:|:----:|:----:|:-------------:|
 | Work with .py files?                    |     ❌     |  ✅   |  ✅  |      ✅       |
-| Finds typing complex code?             |     ✅     |  🤔  |  ❌  |      ✅       |
+| Finds typing complex code?             |     ✅     |  🤔  |  ✅  |      ✅       |
 | Has a lot of strict rules for typing?  |     ✅    |  ❌  |  ❌  |      ✅       |
 | Has a lot of plugins for typing?       |     ❌     |  🤔  |  ❌  |      ✅       |
